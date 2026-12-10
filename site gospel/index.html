@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGE PRODUCTION - La plateforme de la Communauté Chrétienne</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Icônes pour les réseaux sociaux -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+    <!-- 1. EN-TÊTE -->
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Logo Sage Production" class="logo">
+            <span class="brand-name">SAGE PRODUCTION</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#dernieres-sorties">Dernière Sortie</a></li>
+                <li><a href="actualite.html">Actualité</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. SECTION HÉRO -->
+    <section id="accueil" class="hero">
+        <h1>SAGE PRODUCTION</h1>
+        <p>La plateforme de la Communauté Chrétienne</p>
+        <a href="ecouter.html" class="btn-ecouter">
+            <i class="fa-solid fa-circle-play"></i> Ecouter maintenant
+        </a>
+    </section>
+
+    <!-- 3. DERNIÈRES SORTIES & TOP ARTISTE 2026 -->
+    <main class="content-grid">
+        
+        <!-- Gauche : Dernières sorties -->
+        <section id="dernieres-sorties" class="sorties-section">
+            <h2>DERNIÈRE SORTIES</h2>
+            <div class="cards-container">
+                
+                <!-- Carte Vidéo 1 -->
+                <div class="music-card" style="width: 240px;">
+                    <video controls preload="metadata" poster="images/sove-a-la.jpg" onplay="document.getElementById('audio-source').pause()" style="width: 100%; height: 150px; border: 1px solid #d4a024; border-radius: 8px; background: #000;">
+                        <source src="videos/sove-a-la.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la vidéo.
+                    </video>
+                    <h3>Sovè a la</h3>
+                    <p>Loutchina Decius</p>
+                </div>
+
+                <!-- Carte Vidéo 2 -->
+                <div class="music-card" style="width: 240px;">
+                    <video controls preload="metadata" poster="images/stanley.jpg" onplay="document.getElementById('audio-source').pause()" style="width: 100%; height: 150px; border: 1px solid #d4a024; border-radius: 8px; background: #000;">
+                        <source src="videos/stanley-georges-tou-won.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la vidéo.
+                    </video>
+                    <h3>Tou won</h3>
+                    <p>Stanley George</p>
+                </div>
+
+                <!-- Carte 3 : Florestal Dodo -->
+                <div class="music-card play-track-btn" style="cursor: pointer;"
+                     data-src="music/levew-pi-wo.mp3"
+                     data-title="Leve'w pi wo"
+                     data-artist="Florestal Dodo"
+                     data-cover="images/florestal.jpg">
+                    <div class="card-box">
+                        <img src="images/florestal.jpg" alt="Leve'w pi wo">
+                    </div>
+                    <h3>Leve'w pi wo</h3>
+                    <p>Florestal Dodo</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Droite : Top Artiste de l'année 2026 -->
+        <section class="artistes-section">
+            <h2>Les Génération à venir</h2>
+            <div class="artistes-container">
+                
+                <a href="artiste.html?nom=Stephanie%20Massillon" class="artiste-card">
+                    <div class="circle-avatar">
+                        <img src="images/stephani.jpg" alt="Stephanie Massillon">
+                    </div>
+                    <p>Stephanie Massillon</p>
+                </a>
+
+                <a href="artiste.html?nom=Joy%20Clerf%20Derisier" class="artiste-card">
+                    <div class="circle-avatar">
+                        <img src="images/joy.jpg" alt="Joy Clerf Derisier">
+                    </div>
+                    <p class="bordered-name">Joy Clerf Derisier</p>
+                </a>
+
+                <a href="artiste.html?nom=Fre%20Gabe" class="artiste-card">
+                    <div class="circle-avatar">
+                        <img src="images/fre-gabe.jpg" alt="Fre Gabe">
+                    </div>
+                    <p>Fre Gabe</p>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 4. SECTION CONTACT (En bas à droite) -->
+    <section id="contact" class="contact-wrapper">
+        <div class="contact-info">
+            <p>Telephone: <a href="tel:+50939386023">(509) 3938 60 23</a></p>
+            <p>Email: <a href="mailto:sageprod509@gmail.com">sageprod509@gmail.com</a></p>
+        </div>
+        <div class="social-links">
+            <div class="icons">
+                <a href="#" class="yt"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="fb"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="ig"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="x"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <span>@sage_production</span>
+        </div>
+    </section>
+
+    <!-- 5. PIED DE PAGE FIXE (Lecteur Audio) -->
+    <footer class="audio-player-bar">
+        <audio id="audio-source"></audio>
+
+        <div class="now-playing">
+            <img id="track-cover-img" src="images/logo.png" alt="Pochette" class="track-cover">
+            <div class="track-details">
+                <strong id="track-title">Choisissez une musique</strong>
+                <span id="track-artist">Sage Production</span>
+            </div>
+        </div>
+
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button id="prev-btn" title="Précédent">⏮</button>
+                <button id="play-pause-btn" title="Lecture/Pause">▶</button>
+                <button id="next-btn" title="Suivant">⏭</button>
+            </div>
+            <div class="progress-container">
+                <span id="current-time">00:00</span>
+                <input type="range" id="progress-bar" value="0" min="0" max="100">
+                <span id="duration">00:00</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="sci.js"></script>
+</body>
+</html
