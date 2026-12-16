@@ -1,0 +1,539 @@
+/* Réinitialisation et variables */
+:root {
+    --bg-color: #0e0e0e;
+    --gold-color: #d4a024;
+    --gold-hover: #f0b936;
+    --gold-bright: #FFD700;
+    --text-white: #ffffff;
+    --text-gray: #cccccc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-white);
+    padding-bottom: 90px;
+}
+
+/* 1. EN-TÊTE */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 40px;
+    border-bottom: 2px solid var(--gold-color);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    height: 45px;
+    width: auto;
+}
+
+.brand-name {
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* BARRE DE RECHERCHE AVEC ICÔNE INTÉGRÉE */
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #161616;
+    border: 1.5px solid var(--gold-color);
+    border-radius: 25px;
+    padding: 0 15px;
+    width: 300px;
+    max-width: 100%;
+    transition: box-shadow 0.3s;
+}
+
+.search-box:focus-within {
+    box-shadow: 0 0 8px rgba(212, 160, 36, 0.5);
+}
+
+.search-icon-inside {
+    color: var(--gold-color); /* Couleur dorée pour la loupe */
+    display: flex;
+    align-items: center;
+    margin-right: 10px; /* Espace entre la loupe et le texte */
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-white);
+    padding: 9px 0;
+    font-size: 0.9rem;
+    font-family: Arial, sans-serif;
+}
+
+.search-box input::placeholder {
+    color: #888888;
+}
+
+.search-box button {
+    background-color: var(--gold-color);
+    color: #000000;
+    border: none;
+    padding: 9px 15px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.3s;
+}
+
+.search-box button:hover {
+    background-color: var(--gold-hover);
+}
+
+.no-results-msg {
+    text-align: center;
+    color: var(--gold-color);
+    font-size: 1.05rem;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--text-white);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold-color);
+}
+
+/* 2. SECTION HÉRO */
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: var(--text-gray);
+}
+
+.btn-ecouter {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--gold-color);
+    color: #000;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: background 0.3s;
+}
+
+.btn-ecouter:hover {
+    background-color: var(--gold-hover);
+}
+
+/* 3. GRILLE PRINCIPALE */
+.content-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 30px 40px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: var(--gold-color);
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* Dernières sorties */
+.cards-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.music-card {
+    text-decoration: none;
+    color: var(--text-white);
+    width: 150px;
+    transition: transform 0.2s;
+}
+
+.music-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-box {
+    width: 150px;
+    height: 150px;
+    border: 1px solid var(--gold-color);
+    border-radius: 8px;
+    background-color: #161616;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.card-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.music-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.music-card p {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+}
+
+/* Top Artistes */
+.artistes-section h2 {
+    border-left: 2px solid var(--gold-color);
+    padding-left: 10px;
+}
+
+.artistes-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.artiste-card {
+    text-decoration: none;
+    color: var(--text-white);
+    transition: transform 0.2s;
+}
+
+.artiste-card:hover {
+    transform: scale(1.05);
+}
+
+.circle-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 1.5px solid var(--gold-color);
+    background-color: #161616;
+    margin: 0 auto 12px;
+    overflow: hidden;
+}
+
+.circle-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.artiste-card p {
+    font-size: 0.85rem;
+    padding: 0 8px;
+}
+
+.bordered-name {
+    border-left: 1px solid var(--gold-color);
+    border-right: 1px solid var(--gold-color);
+}
+
+/* /* 4. SECTION CONTACT */
+.contact-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 30px 60px 25px;
+    margin-top: 20px;
+    border-top: none; /* Aucune ligne au-dessus de Contact */
+    border-bottom: 2px solid var(--gold-color); /* Ligne dorée placée EN BAS de Contact, juste au-dessus du lecteur */
+    font-family: Arial, sans-serif;
+}
+
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icons a {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.yt { background: #ff0000; }
+.fb { background: #1877f2; }
+.ig { background: #e1306c; }
+.x  { background: #333333; border: 1px solid #666; }
+
+
+.social-links span {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    font-family: Arial, sans-serif;
+}
+
+}
+
+/* 5. PIED DE PAGE FIXE (Lecteur Audio) */
+.audio-player-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #121212;
+    border-top: 2px solid var(--gold-color);
+    padding: 16px 40px 4px; /* Plus d'espace en haut (16px) et très peu en bas (4px) */
+    display: flex;
+    align-items: flex-end; /* Aligne la pochette, le texte et les contrôles vers le bas */
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.now-playing {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 200px;
+    padding-bottom: 2px; /* Descend la pochette et le texte au même niveau que le bas des boutons */
+}
+
+
+.track-cover {
+    width: 45px;
+    height: 45px;
+    background-color: var(--gold-color);
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.track-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.track-details strong {
+    font-size: 0.95rem;
+}
+
+.track-details span {
+    font-size: 0.8rem;
+    color: var(--text-gray);
+}
+
+.player-controls {
+    flex: 1;
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.control-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 5px;
+}
+
+.control-buttons button {
+    background-color: #4da6ff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.control-buttons button:hover {
+    background-color: var(--gold-color);
+    color: black;
+}
+
+.progress-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+}
+
+#progress-bar {
+    flex: 1;
+    accent-color: var(--gold-color);
+    cursor: pointer;
+}
+
+/* 6. PAGES SECONDAIRES & CADRE PUBLICITÉ CONCERT (ACTUALITÉS) */
+.subpage-container {
+    max-width: 950px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.card-info {
+    background: #161616;
+    border: 1px solid var(--gold-color);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Grand cadre doré autour de la publicité du concert */
+.actu-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    background: linear-gradient(145deg, #1a1a1a, #111111);
+    border: 2px solid var(--gold-color);
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 18px rgba(212, 160, 36, 0.2);
+}
+
+/* Cadre photo avec texte doré en bas */
+.actu-img-box {
+    position: relative;
+    width: 230px;
+    height: 250px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1.5px solid var(--gold-bright);
+    background-color: #ffffff;
+}
+
+.actu-img-box .actu-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+.img-badge-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(14, 14, 14, 0.92);
+    color: var(--gold-bright);
+    text-shadow: 0 0 6px rgba(255, 215, 0, 0.5);
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 0.8rem;
+    text-align: center;
+    padding: 8px 5px;
+    letter-spacing: 0.8px;
+    border-top: 1.5px solid var(--gold-bright);
+}
+
+/* Texte de l'annonce à côté de la photo */
+.actu-texte {
+    flex: 1;
+}
+
+.actu-date {
+    display: inline-block;
+    font-size: 0.82rem;
+    color: var(--gold-bright);
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.actu-texte h3 {
+    font-size: 1.3rem;
+    margin-bottom: 14px;
+    color: var(--text-white);
+    line-height: 1.4;
+}
+
+.actu-texte p {
+    font-size: 0.95rem;
+    color: var(--text-gray);
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* Adaptation mobile : la photo passe au-dessus du texte */
+@media (max-width: 680px) {
+    .actu-card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .actu-img-box {
+        width: 100%;
+        max-width: 280px;
+        height: 280px;
+    }
+}
