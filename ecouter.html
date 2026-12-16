@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Écouter - SAGE PRODUCTION</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <!-- BARRE DE RECHERCHE -->
+<form id="search-form" class="search-box" role="search">
+    <span class="search-icon-inside">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+        </svg>
+    </span>
+    <input type="text" id="search-input" placeholder="Rechercher un titre, un artiste..." aria-label="Rechercher">
+</form>
+
+        </nav>
+    </header>
+
+    <div class="subpage-container">
+        <h2>NOS CHANSONS À ÉCOUTER</h2>
+        
+        <!-- Chanson 1 : Votre lecteur original -->
+        <div class="card-info">
+            <h3>Top de Loutchina - Loutchina Decius</h3>
+            <p style="margin: 10px 0; color: #ccc;">Écoutez directement le morceau ci-dessous :</p>
+            <audio class="card-audio" controls 
+                   data-title="Top de Loutchina" 
+                   data-artist="Loutchina Decius" 
+                   data-cover="images/loutchina.jpg" 
+                   style="width: 100%; margin-top: 10px;">
+                <source src="music/top-de-loutchina.mp3" type="audio/mpeg">
+                Votre navigateur ne supporte pas l'audio.
+            </audio>
+        </div>
+
+        <!-- Chanson 2 : Votre lecteur original -->
+        <div class="card-info">
+            <h3>Mwen Kwe - Delly Benson</h3>
+            <audio class="card-audio" controls 
+                   data-title="Mwen Kwe" 
+                   data-artist="Delly Benson" 
+                   data-cover="images/logo.png" 
+                   style="width: 100%; margin-top: 10px;">
+                <source src="music/mwen-kwe.mp3" type="audio/mpeg">
+                Votre navigateur ne supporte pas l'audio.
+            </audio>
+        </div>
+    </div>
+
+    <!-- PIED DE PAGE FIXE (Lecteur Audio) -->
+    <footer class="audio-player-bar">
+        <audio id="audio-source"></audio>
+
+        <div class="now-playing">
+            <img id="track-cover-img" src="images/logo.png" alt="Pochette" class="track-cover">
+            <div class="track-details">
+                <strong id="track-title">Choisissez une musique</strong>
+                <span id="track-artist">Sage Production</span>
+            </div>
+        </div>
+
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button id="prev-btn" title="Précédent">⏮</button>
+                <button id="play-pause-btn" title="Lecture/Pause">▶</button>
+                <button id="next-btn" title="Suivant">⏭</button>
+            </div>
+            <div class="progress-container">
+                <span id="current-time">00:00</span>
+                <input type="range" id="progress-bar" value="0" min="0" max="100">
+                <span id="duration">00:00</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="sci.js"></script>
+</body>
+</html>
